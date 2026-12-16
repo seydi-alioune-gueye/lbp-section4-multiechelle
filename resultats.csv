@@ -1,0 +1,13 @@
+Couleur;Echelle;Normalise;Taille;Reconnaissance;Precision;Rappel;VN;FP;FN;VP;Temps_s
+Gris;simple;non;256;97.2;96.8254;97.6;484;16;12;488;0.113373
+Gris;simple;oui;256;97.1;96.8191;97.4;484;16;13;487;0.123323
+RVB bout a bout;simple;non;768;97.4;97.2112;97.6;486;14;12;488;0.364168
+RVB bout a bout;simple;oui;768;97.4;97.2112;97.6;486;14;12;488;0.354514
+RVB additionnes;simple;non;256;97.1;96.8191;97.4;484;16;13;487;0.306086
+RVB additionnes;simple;oui;256;97.1;96.8191;97.4;484;16;13;487;0.298972
+Gris;multi;non;3584;99;99.1968;98.8;496;4;6;494;3.68545
+Gris;multi;oui;3584;99;99.1968;98.8;496;4;6;494;3.84305
+RVB bout a bout;multi;non;10752;98.8;99.3927;98.2;497;3;9;491;8.06688
+RVB bout a bout;multi;oui;10752;98.8;99.3927;98.2;497;3;9;491;6.44754
+RVB additionnes;multi;non;3584;98.8;99.3927;98.2;497;3;9;491;2.66708
+RVB additionnes;multi;oui;3584;98.8;99.3927;98.2;497;3;9;491;3.91525

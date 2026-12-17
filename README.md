@@ -101,3 +101,4 @@ et l'extraire dans `C:\CNRPark`.
 - [Section 1](https://github.com/seydi-alioune-gueye/lbp-section1-descripteur)
 - [Section 2](https://github.com/seydi-alioune-gueye/lbp-section2-classification)
 - [Section 3](https://github.com/seydi-alioune-gueye/lbp-section3-metriques)
+- [Section 5](https://github.com/seydi-alioune-gueye/lbp-section5-augmentation)
